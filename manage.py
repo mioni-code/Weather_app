@@ -1,4 +1,6 @@
-from modules import app, main_window
+from modules.app import app
+from modules.window import main_window
+
 
 def main():
     try:
@@ -7,6 +9,7 @@ def main():
     except Exception as error:
         print(error)
 
+
 if __name__ == "__main__":
     main()
-    
+
